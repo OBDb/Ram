@@ -3711,7 +3711,8 @@
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1892"}, "freq": 1,
   "signals": [
-    {"id": "RAM_KNOCK_V_CYL_2", "path": "Battery", "fmt": { "len": 16, "max": 327675, "mul": 5, "unit": "millivolts" }, "name": "Knock voltage, cylinder 2"}
+    {"id": "RAM_KNOCK_V_CYL_2_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535,            "unit": "scalar"     }, "name": "Knock voltage, cylinder 2, raw"},
+    {"id": "RAM_KNOCK_V_CYL_2",     "path": "Battery", "fmt": { "len": 16, "max": 327675, "mul": 5, "unit": "millivolts" }, "name": "Knock voltage, cylinder 2"}
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1893"}, "freq": 1,
   "signals": [
@@ -3805,7 +3806,8 @@
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "192B"}, "freq": 1,
   "signals": [
-    {"id": "RAM_CRUISE_CTRL_TGT", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometersPerHour" }, "name": "Cruise control, target"}
+    {"id": "RAM_CRUISE_CTRL_TGT_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar"            }, "name": "Cruise control, target, raw"},
+    {"id": "RAM_CRUISE_CTRL_TGT",     "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometersPerHour" }, "name": "Cruise control, target"}
   ]},
 { "hdr": "DA10", "rax": "10", "din": "03", "dbg": true, "cmd": {"22": "192D"}, "freq": 1,
   "signals": [
@@ -3849,7 +3851,8 @@
   ]},
 { "hdr": "DA10", "rax": "10", "din": "03", "dbg": true, "cmd": {"22": "1955"}, "freq": 30,
   "signals": [
-    {"id": "RAM_BATT_V_ECU", "path": "Battery", "fmt": { "len": 16, "max": 20, "div": 2000, "unit": "volts" }, "name": "Battery voltage"}
+    {"id": "RAM_BATT_V_ECU",     "path": "Battery", "fmt": { "len": 16, "max": 20,    "div": 2000, "unit": "volts"  }, "name": "Battery voltage"},
+    {"id": "RAM_BATT_V_ECU_RAW", "path": "Battery", "fmt": { "len": 16, "max": 65535,              "unit": "scalar" }, "name": "Battery voltage, raw"}
   ]},
 { "hdr": "DA10", "rax": "10", "dbg": true, "cmd": {"22": "1959"}, "freq": 1,
   "signals": [
@@ -3992,19 +3995,23 @@
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "2B1B"}, "freq": 1,
   "signals": [
-    {"id": "RAM_WSS_RR", "path": "Movement", "fmt": { "len": 16, "max": 300, "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"}
+    {"id": "RAM_WSS_RR",     "path": "Movement", "fmt": { "len": 16, "max": 300,   "unit": "kilometersPerHour" }, "name": "Rear right wheel speed"},
+    {"id": "RAM_WSS_RR_RAW", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "scalar"            }, "name": "Rear right wheel speed, raw"}
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "2B1C"}, "freq": 1,
   "signals": [
-    {"id": "RAM_WSS_RL", "path": "Movement", "fmt": { "len": 16, "max": 300, "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"}
+    {"id": "RAM_WSS_RL",     "path": "Movement", "fmt": { "len": 16, "max": 300,   "unit": "kilometersPerHour" }, "name": "Rear left wheel speed"},
+    {"id": "RAM_WSS_RL_RAW", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "scalar"            }, "name": "Rear left wheel speed, raw"}
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "2B1D"}, "freq": 1,
   "signals": [
-    {"id": "RAM_WSS_FR", "path": "Movement", "fmt": { "len": 16, "max": 300, "unit": "kilometersPerHour" }, "name": "Front right wheel speed"}
+    {"id": "RAM_WSS_FR",     "path": "Movement", "fmt": { "len": 16, "max": 300,   "unit": "kilometersPerHour" }, "name": "Front right wheel speed"},
+    {"id": "RAM_WSS_FR_RAW", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "scalar"            }, "name": "Front right wheel speed, raw"}
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "2B1E"}, "freq": 1,
   "signals": [
-    {"id": "RAM_WSS_FL", "path": "Movement", "fmt": { "len": 16, "max": 300, "unit": "kilometersPerHour" }, "name": "Front left wheel speed"}
+    {"id": "RAM_WSS_FL",     "path": "Movement", "fmt": { "len": 16, "max": 300,   "unit": "kilometersPerHour" }, "name": "Front left wheel speed"},
+    {"id": "RAM_WSS_FL_RAW", "path": "Movement", "fmt": { "len": 16, "max": 65535, "unit": "scalar"            }, "name": "Front left wheel speed, raw"}
   ]},
 { "hdr": "DA18", "rax": "18", "dbg": true, "cmd": {"22": "F158"}, "freq": 86400,
   "signals": [
